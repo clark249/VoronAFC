@@ -85,7 +85,7 @@
             "remember_spool": false,
             "spool_id": 4,
             "color": "#2e04fd",
-            "weight": 750.0,
+            "weight": 680.3210483661359,
             "extruder_temp": 260,
             "bed_temp": 100,
             "runout_lane": null,
